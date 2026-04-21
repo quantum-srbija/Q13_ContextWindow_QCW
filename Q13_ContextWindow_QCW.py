@@ -61,7 +61,7 @@ except ImportError:
 # =========================
 # Konfiguracija
 # =========================
-CSV_PATH = Path("/Users/4c/Desktop/GHQ/data/loto7hh_4600_k31.csv")
+CSV_PATH = Path("/data/loto7hh_4600_k31.csv")
 N_NUMBERS = 7
 N_MAX = 39
 
@@ -256,7 +256,7 @@ if __name__ == "__main__":
 Q13 Context Window (QCW — superpozicija prozora): CSV: /data/loto7hh_4600_k31.csv
 redova: 4600 | seed: 39
 BEST hparam: nq= 5 | m (aux): 1 | M (prozora): 2 | W_i: [4600, 2300] | cos(bias, freq_csv): 0.899984
-predikcija NEXT: (7, 9, 19, 22, 24, 28, 31)
+predikcija NEXT: (7, 9, x, y, z, 28, 31)
 """
 
 
